@@ -72,6 +72,8 @@ export NVM_DIR="$HOME/.nvm"
 
 eval "$(npm completion)"
 
+eval "$(chezmoi completion bash)"
+
 ### LOAD SSH KEYS ###
 
 eval "$(keychain --eval --quiet ~/.ssh/id_ed25519)"
