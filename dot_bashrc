@@ -74,6 +74,8 @@ eval "$(npm completion)"
 
 eval "$(chezmoi completion bash)"
 
+eval "$(pdm completion bash)"
+
 ### LOAD SSH KEYS ###
 
 eval "$(keychain --eval --quiet ~/.ssh/id_ed25519)"
