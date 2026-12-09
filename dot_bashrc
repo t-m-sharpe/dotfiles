@@ -83,6 +83,4 @@ eval "$(keychain --eval --quiet ~/.ssh/id_ed25519)"
 # Customise the prompt: blue cwd followed by white $ followed by space
 export PS1='\[\e[01;34m\]\w\[\e[00m\]\$ '
 
-export EDITOR=code
-
 clear
