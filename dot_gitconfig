@@ -1,0 +1,17 @@
+[alias]
+	lsalias = config --get-regexp ^alias
+	newslate = "!f() { branch=$(git branch --show-current) && git switch main && git pull && git branch -D \"$branch\"; }; f"
+	renrem = "!f() { if [ -z \"$1\" ]; then echo \"Usage: git renrem <new-branch-name>\"; return 1; fi; old=$(git branch --show-current); git branch -m \"$1\" && git push -u origin \"$1\" && git push origin --delete \"$old\"; }; f"
+	rmalias = "!f() { if [ -z \"$1\" ]; then echo \"Usage: git rmalias <alias-name>\"; return 1; fi; git config --global --unset alias.\"$1\"; }; f"
+	ovrloc = reset --hard '@{u}'
+[core]
+	editor = code --wait
+[fetch]
+	prune = true
+[init]
+	defaultBranch = main
+[push]
+	autoSetupRemote = true
+[user]
+	name = Tom Sharpe
+	email = tom.sharpe@ndcn.ox.ac.uk
