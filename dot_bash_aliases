@@ -23,6 +23,7 @@ alias alert='notify-send --urgency=low -i "$([ $? = 0 ] && echo terminal || echo
 alias cl='clear'
 
 alias ch='chezmoi edit --apply'
+alias chadd='chezmoi add'
 alias chconf='(cd "$(chezmoi source-path)" && code --wait .chezmoi.toml.tmpl) && chezmoi init --apply'
 alias chdiff='chezmoi git diff'
 alias chpush='chezmoi push'
